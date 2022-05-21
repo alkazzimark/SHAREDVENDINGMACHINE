@@ -1,0 +1,4 @@
+1.0dev分支：无传送带无电动门
+smallmachinewithgate:无传送带有电动门
+big_machine_dev:有传送带，有电动门
+2.0：新版sdk
